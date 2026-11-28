@@ -5,6 +5,8 @@ Turning fragmented data into analytics-ready assets teams can trust.
 
 📍 São Paulo, Brazil (GMT-3) · Open to remote roles · Working with a US client
 
+🌐 **Portfolio: [victorpinheiroo.github.io](https://victorpinheiroo.github.io)** — experience, projects and a live SQL console over my gold layer (EN/PT)
+
 ---
 
 ### What I do
@@ -22,4 +24,4 @@ end-to-end data engineering pipeline on Brazilian public-health surveillance dat
 Medallion architecture, ADR-documented decisions, GitHub-native Parquet, DuckDB dashboard.
 
 ### Contact
-[LinkedIn](https://linkedin.com/in/victorpinheiroo) · vitorpinheirocontato@gmail.com
+[Portfolio](https://victorpinheiroo.github.io) · [LinkedIn](https://linkedin.com/in/victorpinheiroo) · vitorpinheirocontato@gmail.com
