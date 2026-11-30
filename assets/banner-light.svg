@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Victor Pinheiro, Data Engineer: I build data pipelines that do not lose data quietly.">
+<style>
+.n{font:800 66px 'Inter','Segoe UI',Helvetica,Arial,sans-serif;fill:#1c1a16;letter-spacing:-2px}
+.t{font:500 25px 'Inter','Segoe UI',Helvetica,Arial,sans-serif;fill:#1c1a16}
+.g{fill:#9a6608}
+.m{font:500 15px 'JetBrains Mono',Consolas,'Courier New',monospace;fill:#5f5a50}
+.b{font-weight:600;fill:#1c1a16}
+.tag{font:600 13px 'JetBrains Mono',Consolas,'Courier New',monospace;fill:#9a6608;letter-spacing:1.5px}
+.tm{font:500 15px 'JetBrains Mono',Consolas,'Courier New',monospace;fill:#1c1a16}
+.ok{fill:#1f8a4c} .run{fill:#2563c9} .dim{fill:#8a8478} .pr{fill:#9a6608}
+@keyframes flow{from{transform:translateX(0)}to{transform:translateX(72px)}}
+.dot{animation:flow 1.8s linear infinite}
+@keyframes blink{50%{opacity:0}}
+.caret{animation:blink 1s steps(1) infinite}
+@media (prefers-reduced-motion:reduce){.dot,.caret{animation:none}}
+</style>
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1c1a16" stroke-opacity=".05"/></pattern>
+<radialGradient id="glow" cx="78%" cy="0%" r="65%"><stop offset="0" stop-color="#9a6608" stop-opacity=".16"/><stop offset="1" stop-color="#9a6608" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="300" rx="18" fill="#f6f3ec"/>
+<rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+<rect width="1200" height="300" rx="18" fill="url(#glow)"/>
+<rect x=".5" y=".5" width="1199" height="299" rx="18" fill="none" stroke="#e2dbcd"/>
+<rect x="56" y="44" width="148" height="28" rx="6" fill="#9a6608" fill-opacity=".10" stroke="#9a6608" stroke-opacity=".45"/>
+<text x="68" y="63" class="tag">DATA ENGINEER</text>
+<text x="218" y="63" class="m">São Paulo, BR · Remote</text>
+<rect x="58" y="110" width="9" height="20" rx="2" fill="#95561d"/><rect x="70" y="100" width="9" height="30" rx="2" fill="#5d6673"/><rect x="82" y="88" width="9" height="42" rx="2" fill="#9a6608"/>
+<text x="106" y="132" class="n">Victor Pinheiro</text>
+<text x="56" y="182" class="t">I build data pipelines that <tspan class="g">don’t lose data quietly.</tspan></text>
+<text x="56" y="218" class="m">Azure · Databricks · PySpark · SQL · Medallion · Data Quality</text>
+<rect x="56" y="250" width="12" height="12" rx="3" fill="#95561d"/><text x="76" y="261" class="m b">bronze</text><rect x="206" y="250" width="12" height="12" rx="3" fill="#5d6673"/><text x="226" y="261" class="m b">silver</text><rect x="356" y="250" width="12" height="12" rx="3" fill="#9a6608"/><text x="376" y="261" class="m b">gold</text><rect x="506" y="250" width="12" height="12" rx="3" fill="#1c1a16"/><text x="526" y="261" class="m b">serve</text><clipPath id="p0"><rect x="136" y="249" width="62" height="14"/></clipPath><line x1="138" y1="256" x2="196" y2="256" stroke="#8a8478" stroke-dasharray="5 5"/><g clip-path="url(#p0)"><circle class="dot" cx="132" cy="256" r="3.5" fill="#9a6608" style="animation-delay:0.0s"/></g><clipPath id="p1"><rect x="286" y="249" width="62" height="14"/></clipPath><line x1="288" y1="256" x2="346" y2="256" stroke="#8a8478" stroke-dasharray="5 5"/><g clip-path="url(#p1)"><circle class="dot" cx="282" cy="256" r="3.5" fill="#9a6608" style="animation-delay:0.6s"/></g><clipPath id="p2"><rect x="436" y="249" width="62" height="14"/></clipPath><line x1="438" y1="256" x2="496" y2="256" stroke="#8a8478" stroke-dasharray="5 5"/><g clip-path="url(#p2)"><circle class="dot" cx="432" cy="256" r="3.5" fill="#9a6608" style="animation-delay:1.2s"/></g>
+<rect x="720" y="40" width="430" height="220" rx="12" fill="#fffdf8" stroke="#e2dbcd"/>
+<path d="M720 52a12 12 0 0 1 12-12h406a12 12 0 0 1 12 12v22H720z" fill="#f1ece2"/>
+<circle cx="740" cy="57" r="5" fill="#ff5f57"/><circle cx="757" cy="57" r="5" fill="#febc2e"/><circle cx="774" cy="57" r="5" fill="#28c840"/>
+<text x="794" y="62" class="m dim" style="font-size:12px">career.py · stage=all</text>
+<text x="740" y="106" class="tm"><tspan class="pr">$</tspan> python career.py --stage all</text>
+<text x="740" y="136" class="tm"><tspan class="ok">✓</tspan> dhl_supply_chain</text><text x="958" y="136" class="tm dim">2020–2023</text><text x="740" y="162" class="tm"><tspan class="ok">✓</tspan> itau_unibanco</text><text x="958" y="162" class="tm dim">2024–2025</text><text x="740" y="188" class="tm"><tspan class="ok">✓</tspan> act_digital</text><text x="958" y="188" class="tm dim">2025</text><text x="740" y="214" class="tm"><tspan class="run">▶</tspan> lean_solutions_group</text><text x="958" y="214" class="tm dim">2026–now</text><text x="1052" y="214" class="tm run">running</text>
+<text x="740" y="240" class="tm dim">rows_lost_silently = <tspan class="ok">0</tspan></text>
+<rect class="caret" x="960" y="228" width="8" height="15" fill="#9a6608"/>
+</svg>
